@@ -1,0 +1,10 @@
+<?php 
+function multiplicar($numero1, $numero2){
+    $resultado =$numero1 * $numero2;
+    return $resultado;
+}
+    $total = multiplicar(5,4);
+    echo $total;
+    
+Resultado:
+20
